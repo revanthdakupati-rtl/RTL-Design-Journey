@@ -1,38 +1,42 @@
-# RTL-Design-Journey
-My Verilog RTL design projects and learning journey towards becoming an RTL Design Engineer. 
-D Flip-Flop using Verilog HDL
+# RTL Design Journey 🚀
 
-Project Overview
+Welcome to my RTL Design and Verilog HDL learning journey!
 
-Designed and implemented a positive-edge-triggered D Flip-Flop using Verilog HDL.
+I am D. Revanth, a 3rd-year Electronics and Communication Engineering student, interested in Digital Design, Verilog HDL, and VLSI.
 
-Design Description
+## 🎯 Career Goal
+Aspiring RTL Design Engineer.
 
-A D Flip-Flop is a sequential circuit that stores one bit of data. It captures the input D at the rising edge of the clock and transfers it to output Q.
-
-Verilog Concepts Used
-
-- Module declaration
-- Input and output ports
-- Always block
-- Positive edge triggering ("posedge")
-- Non-blocking assignment ("<=")
-
-Tools Used
-
+## 🛠️ Tools & Technologies
 - Verilog HDL
 - Xilinx Vivado
+- Digital Electronics
+- RTL Design
+- Simulation and Synthesis
 
-Project Files
+## 📚 RTL Projects
 
-- "d_flipflop.v" – RTL design code
-- "dff_tb.v" – Testbench
-- "dff_waveform.png" – Simulation waveform
+### 1. D Flip-Flop (1-bit)
+- Designed using Verilog HDL.
+- Verified using a testbench.
+- Simulated and synthesized using Vivado.
 
-Simulation Result
+### 2. D Flip-Flop (8-bit)
+- Designed an 8-bit D Flip-Flop.
+- Verified different 8-bit input patterns.
+- Completed simulation and synthesis.
+- Verified 8 Slice Registers in Vivado.
 
-The D Flip-Flop was simulated in Vivado. The output Q follows the input D at the rising edge of the clock and holds its previous value between clock edges.
+## 📈 Learning Goals
+- Combinational and Sequential Circuits
+- Counters and Registers
+- Finite State Machines (FSM)
+- Verilog RTL Design
+- Advanced Digital Design
+- RISC-V Architecture
 
-Learning Outcome
+## 👨‍💻 About Me
+D. Revanth  
+B.Tech – Electronics and Communication Engineering
 
-Learned how to design, simulate and verify a sequential digital circuit using Verilog HDL.
+This repository documents my continuous learning, practical implementations, and progress toward becoming an RTL Design Engineer.
